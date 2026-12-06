@@ -77,3 +77,70 @@ public class Car<T , U  , V>{
     }
 
 }
+
+
+================================================================================
+GENERICS IN JAVA COLLECTIONS
+================================================================================
+
+1. What are Generics?
+Generics (<Type>) specify what type of data a collection can store.
+
+2. Generics in Different Collections
+
+List<Student>        -> Stores Student objects.
+Set<String>          -> Stores unique Strings.
+Queue<Integer>       -> Stores Integers.
+Map<String, Student> -> String keys, Student values.
+
+Map is different because it uses two generic types: <Key, Value>.
+
+3. Can We Use Collections Without Generics?
+
+Yes. Java allows collections without Generics. This is called a Raw Type.
+
+List list = new ArrayList();
+Set set = new HashSet();
+Queue queue = new LinkedList();
+Map map = new HashMap();
+
+Raw collections can store different data types:
+
+list.add("Barham");
+list.add(100);
+list.add(new Student());
+
+However, raw types are unsafe and can cause runtime errors.
+
+4. Generics vs Raw Types
+
+With Generics             Without Generics
+List<String>              List
+Set<Integer>              Set
+Queue<Student>            Queue
+Map<String, Student>      Map
+
+Why use Generics?
+- Type safety.
+- Prevents adding incorrect data types.
+- Reduces runtime errors.
+- Avoids unnecessary type casting.
+
+5. Important Rule: Primitives
+
+Generics cannot use primitive types. Use wrapper classes instead.
+
+int       -> Integer
+double    -> Double
+boolean   -> Boolean
+char      -> Character
+
+List<Integer> numbers = new ArrayList<>(); // Correct
+List<int> numbers = new ArrayList<>();     // Incorrect
+
+REMEMBER
+- Generics are optional, but strongly recommended.
+- List, Set, and Queue usually use one type: <E>.
+- Map uses two types: <K, V>.
+- Without Generics = Raw Type (avoid in normal projects).
+- Generics work with standard Java collections, not just ArrayList.

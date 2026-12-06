@@ -16,21 +16,18 @@ This repository tracks hands-on practice projects focused on building solid Java
   - Composition & Class Relationships
 - **Advanced Core Concepts:** Generics, Anonymous Classes, Enums, File I/O (`BufferedReader`, `FileWriter`), and basic Multithreading.
 
----
-
 ## 🛠️ Tech Stack & Tools
 
 - **Language:** Java (JDK 17+)
 - **IDE:** IntelliJ IDEA
 - **Version Control:** Git & GitHub
 
----
-
 ## 💻 Getting Started
 
 To clone and run these projects locally, follow these steps:
 
 ### Prerequisites
+
 Make sure you have the Java Development Kit (JDK 17 or higher) installed on your system.
 
 ### Installation
@@ -38,3 +35,12 @@ Make sure you have the Java Development Kit (JDK 17 or higher) installed on your
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/BarhamSlah/UpperBegginer.git](https://github.com/BarhamSlah/UpperBegginer.git)
+   ```
+
+## Learning Path
+
+This is the second stage: it builds on beginner syntax and develops confidence with objects, OOP, and commonly used Java APIs.
+
+**Main topics:** objects and constructors, object arrays, inheritance and polymorphism, interfaces and abstraction, exceptions (including custom and propagated exceptions), enums, generics, collections fundamentals (List, Set, Queue, and Map concepts), file handling, annotations, and introductory multithreading.
+
+Continue to [Intermediate-Level](https://github.com/BarhamSlah/Intermediate-Level) for deeper collection use, sorting strategies, lambdas, Streams, inner classes, and more advanced concurrency concepts.
