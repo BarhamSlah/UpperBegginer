@@ -1,12 +1,11 @@
-1. Normal Interface
-Definition: An interface containing two or more abstract methods.
+```
+Interface type	  Abstract methods   	Default methods  	Static methods
+Normal	          Multiple (usually 2+)   	Yes	                  Yes
+Functional	      Exactly 1	                Yes	                  Yes
+Marker	          0	                        Yes, technically	  Yes, technically
 
-2. Functional Interface (SAM - Single Abstract Method)
-Definition: An interface containing exactly one abstract method.
-@FunctionalInterface won't let you to make more than 1 method in the Interface 
-
-3. Marker Interface (Blank Interface)
-Definition: An interface that has no methods or fields (it is completely empty). 
+@FunctionalInterface won't let you to make more than 1 method in the Interface
+```
 
 
 Use an interface when:
